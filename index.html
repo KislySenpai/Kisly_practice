@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2eee5" />
+    <title>NOA STUDIO — Arte digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ir al inicio">
+        <span class="brand-mark">N<span>S</span></span>
+        <span class="brand-name">NOA STUDIO</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a class="active" href="#work">Obras</a>
+        <a href="#about">Acerca</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow">ARTISTA DIGITAL · BARCELONA</p>
+        <h1 id="intro-title">Mundos <em>oníricos</em><br />hechos visibles.</h1>
+        <div class="intro-footer">
+          <p>Exploraciones visuales entre<br />naturaleza, memoria y tecnología.</p>
+          <a class="round-link" href="#work" aria-label="Ver obras"><span>↓</span></a>
+        </div>
+      </section>
+
+      <section class="gallery" id="work" aria-label="Galería de obras">
+        <div class="gallery-toolbar">
+          <p><span id="piece-count">06</span> obras seleccionadas</p>
+          <div class="filters" role="group" aria-label="Filtrar obras">
+            <button class="filter active" data-filter="all">Todo</button>
+            <button class="filter" data-filter="edition">Ediciones</button>
+            <button class="filter" data-filter="commission">Comisiones</button>
+          </div>
+        </div>
+
+        <div class="art-grid">
+          <article class="art-card tall" data-category="edition">
+            <button class="art-button" type="button" data-title="GARDEN OF STATIC" data-year="2026" data-type="Edición digital · 1/20">
+              <div class="art-image image-one"><span class="image-index">01</span></div>
+              <div class="art-meta"><h2>Garden of Static</h2><p>2026</p></div>
+            </button>
+          </article>
+          <article class="art-card" data-category="commission">
+            <button class="art-button" type="button" data-title="SILENT CURRENT" data-year="2025" data-type="Comisión · Serie">
+              <div class="art-image image-two"><span class="image-index">02</span></div>
+              <div class="art-meta"><h2>Silent Current</h2><p>2025</p></div>
+            </button>
+          </article>
+          <article class="art-card" data-category="edition">
+            <button class="art-button" type="button" data-title="AFTERIMAGE NO. 7" data-year="2025" data-type="Edición digital · 1/12">
+              <div class="art-image image-three"><span class="image-index">03</span></div>
+              <div class="art-meta"><h2>Afterimage No. 7</h2><p>2025</p></div>
+            </button>
+          </article>
+          <article class="art-card wide" data-category="commission">
+            <button class="art-button" type="button" data-title="SOFT MACHINES" data-year="2024" data-type="Comisión · Instalación">
+              <div class="art-image image-four"><span class="image-index">04</span></div>
+              <div class="art-meta"><h2>Soft Machines</h2><p>2024</p></div>
+            </button>
+          </article>
+          <article class="art-card" data-category="edition">
+            <button class="art-button" type="button" data-title="LUNAR STUDY" data-year="2024" data-type="Edición digital · 1/25">
+              <div class="art-image image-five"><span class="image-index">05</span></div>
+              <div class="art-meta"><h2>Lunar Study</h2><p>2024</p></div>
+            </button>
+          </article>
+          <article class="art-card tall" data-category="commission">
+            <button class="art-button" type="button" data-title="ORGANIC SIGNAL" data-year="2023" data-type="Comisión · Identidad">
+              <div class="art-image image-six"><span class="image-index">06</span></div>
+              <div class="art-meta"><h2>Organic Signal</h2><p>2023</p></div>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <p class="eyebrow">SOBRE EL ESTUDIO</p>
+        <div class="about-copy">
+          <h2>Creo imágenes donde lo digital y lo orgánico dejan de ser opuestos.</h2>
+          <p>Mi práctica combina collage digital, diseño 3D y procesos generativos para construir paisajes emocionales. Trabajo con museos, marcas culturales y coleccionistas de todo el mundo.</p>
+        </div>
+      </section>
+
+      <footer id="contact">
+        <p class="eyebrow">¿TENEMOS UN PROYECTO?</p>
+        <a class="email" href="mailto:hola@noastudio.art">hola@noastudio.art <span>↗</span></a>
+        <div class="footer-bottom">
+          <p>© 2026 NOA STUDIO</p>
+          <div><a href="#">Instagram</a><a href="#">Behance</a></div>
+        </div>
+      </footer>
+    </main>
+
+    <div class="mobile-menu" aria-hidden="true">
+      <nav><a href="#work">Obras</a><a href="#about">Acerca</a><a href="#contact">Contacto</a></nav>
+    </div>
+
+    <dialog class="art-modal">
+      <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <div class="modal-art"></div>
+      <div class="modal-info"><p id="modal-type"></p><h2 id="modal-title"></h2><p id="modal-year"></p></div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
